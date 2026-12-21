@@ -27,3 +27,8 @@ Xây dựng home lab AI điều khiển bằng điện thoại, trong đó NAS �
 ### Bản Pro
 
 **Multi-Agent AI Home Lab Builder Pro** (14,99 USD, trả một lần) có trên Agensi: https://www.agensi.io — tìm theo tên skill của Le Trung Dung.
+
+## Guide / Hướng dẫn
+
+- **English:** All skills by Le Trung Dung on Agensi: https://www.agensi.io/creators/letrungdung
+- **Tiếng Việt:** Mọi skill của Lê Trung Dũng trên Agensi: https://www.agensi.io/creators/letrungdung
