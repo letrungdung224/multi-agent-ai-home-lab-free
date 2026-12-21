@@ -13,7 +13,7 @@ Build a phone-controlled AI home lab where a NAS coordinates a team of AI roles 
 
 ### Pro edition
 
-**Multi-Agent AI Home Lab Builder Pro** ($19 one-time) is on Agensi: https://www.agensi.io — search for the skill name by Le Trung Dung.
+**Multi-Agent AI Home Lab Builder Pro** ($14.99 one-time) is on Agensi: https://www.agensi.io — search for the skill name by Le Trung Dung.
 
 ## Tiếng Việt
 
@@ -26,4 +26,4 @@ Xây dựng home lab AI điều khiển bằng điện thoại, trong đó NAS �
 
 ### Bản Pro
 
-**Multi-Agent AI Home Lab Builder Pro** (19 USD, trả một lần) có trên Agensi: https://www.agensi.io — tìm theo tên skill của Le Trung Dung.
+**Multi-Agent AI Home Lab Builder Pro** (14,99 USD, trả một lần) có trên Agensi: https://www.agensi.io — tìm theo tên skill của Le Trung Dung.
